@@ -1,0 +1,1021 @@
+SUBJECT_ID,HADM_ID,CATEGORY,TEXT
+1,10001,Discharge summary,The patient was admitted with hypertension. placed on ventilator. recovered fully.
+2,10002,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. no complications.
+3,10003,Discharge summary,The patient was admitted with COPD. administered IV fluids. discharged in stable condition.
+4,10004,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. discharged in stable condition.
+5,10005,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. transferred to ICU.
+6,10006,Discharge summary,The patient was admitted with pneumonia. managed with insulin. recovered fully.
+7,10007,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. no complications.
+8,10008,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged in stable condition.
+9,10009,Discharge summary,The patient was admitted with sepsis. placed on ventilator. transferred to ICU.
+10,10010,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. expired during hospital stay.
+11,10011,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. transferred to ICU.
+12,10012,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. recovered fully.
+13,10013,Discharge summary,The patient was admitted with stroke. placed on ventilator. scheduled for follow-up.
+14,10014,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. discharged to rehab.
+15,10015,Discharge summary,The patient was admitted with sepsis. underwent stent placement. no complications.
+16,10016,Discharge summary,The patient was admitted with sepsis. administered IV fluids. transferred to step-down unit.
+17,10017,Discharge summary,The patient was admitted with kidney disease. surgery performed. recovered fully.
+18,10018,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. recovered fully.
+19,10019,Discharge summary,The patient was admitted with pneumonia. surgery performed. transferred to step-down unit.
+20,10020,Discharge summary,The patient was admitted with hypertension. placed on ventilator. expired during hospital stay.
+21,10021,Discharge summary,The patient was admitted with stroke. underwent stent placement. transferred to step-down unit.
+22,10022,Discharge summary,The patient was admitted with COPD. surgery performed. scheduled for follow-up.
+23,10023,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. discharged in stable condition.
+24,10024,Discharge summary,The patient was admitted with COPD. received dialysis. recovered fully.
+25,10025,Discharge summary,The patient was admitted with kidney disease. surgery performed. no complications.
+26,10026,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. transferred to step-down unit.
+27,10027,Discharge summary,The patient was admitted with appendicitis. received dialysis. discharged in stable condition.
+28,10028,Discharge summary,The patient was admitted with heart failure. underwent stent placement. requires long-term care.
+29,10029,Discharge summary,The patient was admitted with sepsis. managed with insulin. transferred to step-down unit.
+30,10030,Discharge summary,The patient was admitted with stroke. started on beta-blockers. requires long-term care.
+31,10031,Discharge summary,The patient was admitted with COPD. administered IV fluids. requires long-term care.
+32,10032,Discharge summary,The patient was admitted with kidney disease. managed with insulin. transferred to step-down unit.
+33,10033,Discharge summary,The patient was admitted with hypertension. surgery performed. recovered fully.
+34,10034,Discharge summary,The patient was admitted with stroke. blood transfusion given. scheduled for follow-up.
+35,10035,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. discharged to rehab.
+36,10036,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. no complications.
+37,10037,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. no complications.
+38,10038,Discharge summary,The patient was admitted with stroke. received dialysis. transferred to ICU.
+39,10039,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. expired during hospital stay.
+40,10040,Discharge summary,The patient was admitted with stroke. chemotherapy started. discharged in stable condition.
+41,10041,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. transferred to step-down unit.
+42,10042,Discharge summary,The patient was admitted with kidney disease. managed with insulin. discharged to rehab.
+43,10043,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. requires long-term care.
+44,10044,Discharge summary,The patient was admitted with stroke. administered IV fluids. no complications.
+45,10045,Discharge summary,The patient was admitted with sepsis. chemotherapy started. recovered fully.
+46,10046,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. scheduled for follow-up.
+47,10047,Discharge summary,The patient was admitted with sepsis. administered IV fluids. scheduled for follow-up.
+48,10048,Discharge summary,The patient was admitted with diabetes. managed with insulin. no complications.
+49,10049,Discharge summary,The patient was admitted with COPD. placed on ventilator. transferred to ICU.
+50,10050,Discharge summary,The patient was admitted with hypertension. administered IV fluids. discharged in stable condition.
+51,10051,Discharge summary,The patient was admitted with sepsis. blood transfusion given. scheduled for follow-up.
+52,10052,Discharge summary,The patient was admitted with COPD. underwent stent placement. recovered fully.
+53,10053,Discharge summary,The patient was admitted with sepsis. managed with insulin. recovered fully.
+54,10054,Discharge summary,The patient was admitted with hypertension. chemotherapy started. transferred to ICU.
+55,10055,Discharge summary,The patient was admitted with pneumonia. surgery performed. no complications.
+56,10056,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. no complications.
+57,10057,Discharge summary,The patient was admitted with pneumonia. managed with insulin. transferred to ICU.
+58,10058,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. transferred to step-down unit.
+59,10059,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. transferred to ICU.
+60,10060,Discharge summary,The patient was admitted with COPD. chemotherapy started. discharged in stable condition.
+61,10061,Discharge summary,The patient was admitted with heart failure. underwent stent placement. scheduled for follow-up.
+62,10062,Discharge summary,The patient was admitted with hypertension. administered IV fluids. transferred to step-down unit.
+63,10063,Discharge summary,The patient was admitted with hypertension. underwent stent placement. transferred to step-down unit.
+64,10064,Discharge summary,The patient was admitted with COPD. blood transfusion given. expired during hospital stay.
+65,10065,Discharge summary,The patient was admitted with diabetes. underwent stent placement. transferred to ICU.
+66,10066,Discharge summary,The patient was admitted with stroke. blood transfusion given. transferred to step-down unit.
+67,10067,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. recovered fully.
+68,10068,Discharge summary,The patient was admitted with hypertension. managed with insulin. scheduled for follow-up.
+69,10069,Discharge summary,The patient was admitted with stroke. placed on ventilator. expired during hospital stay.
+70,10070,Discharge summary,The patient was admitted with stroke. managed with insulin. no complications.
+71,10071,Discharge summary,The patient was admitted with COPD. administered IV fluids. no complications.
+72,10072,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. expired during hospital stay.
+73,10073,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. recovered fully.
+74,10074,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. discharged in stable condition.
+75,10075,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. requires long-term care.
+76,10076,Discharge summary,The patient was admitted with sepsis. received dialysis. no complications.
+77,10077,Discharge summary,The patient was admitted with sepsis. chemotherapy started. scheduled for follow-up.
+78,10078,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. transferred to ICU.
+79,10079,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. expired during hospital stay.
+80,10080,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged in stable condition.
+81,10081,Discharge summary,The patient was admitted with hypertension. surgery performed. transferred to step-down unit.
+82,10082,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. transferred to step-down unit.
+83,10083,Discharge summary,The patient was admitted with kidney disease. received dialysis. transferred to ICU.
+84,10084,Discharge summary,The patient was admitted with stroke. received dialysis. requires long-term care.
+85,10085,Discharge summary,The patient was admitted with stroke. administered IV fluids. transferred to step-down unit.
+86,10086,Discharge summary,The patient was admitted with appendicitis. managed with insulin. expired during hospital stay.
+87,10087,Discharge summary,The patient was admitted with sepsis. placed on ventilator. recovered fully.
+88,10088,Discharge summary,The patient was admitted with stroke. administered IV fluids. discharged to rehab.
+89,10089,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. no complications.
+90,10090,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. no complications.
+91,10091,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. recovered fully.
+92,10092,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. transferred to ICU.
+93,10093,Discharge summary,The patient was admitted with diabetes. managed with insulin. requires long-term care.
+94,10094,Discharge summary,The patient was admitted with stroke. managed with insulin. requires long-term care.
+95,10095,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. transferred to ICU.
+96,10096,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. discharged to rehab.
+97,10097,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. transferred to ICU.
+98,10098,Discharge summary,The patient was admitted with pneumonia. surgery performed. discharged to rehab.
+99,10099,Discharge summary,The patient was admitted with COPD. managed with insulin. expired during hospital stay.
+100,10100,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. transferred to step-down unit.
+101,10101,Discharge summary,The patient was admitted with sepsis. chemotherapy started. expired during hospital stay.
+102,10102,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. requires long-term care.
+103,10103,Discharge summary,The patient was admitted with stroke. blood transfusion given. transferred to ICU.
+104,10104,Discharge summary,The patient was admitted with COPD. treated with antibiotics. scheduled for follow-up.
+105,10105,Discharge summary,The patient was admitted with stroke. administered IV fluids. discharged in stable condition.
+106,10106,Discharge summary,The patient was admitted with hypertension. placed on ventilator. scheduled for follow-up.
+107,10107,Discharge summary,The patient was admitted with hypertension. placed on ventilator. requires long-term care.
+108,10108,Discharge summary,The patient was admitted with COPD. administered IV fluids. scheduled for follow-up.
+109,10109,Discharge summary,The patient was admitted with heart failure. blood transfusion given. recovered fully.
+110,10110,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. requires long-term care.
+111,10111,Discharge summary,The patient was admitted with COPD. chemotherapy started. scheduled for follow-up.
+112,10112,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. scheduled for follow-up.
+113,10113,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. requires long-term care.
+114,10114,Discharge summary,The patient was admitted with heart failure. administered IV fluids. discharged in stable condition.
+115,10115,Discharge summary,The patient was admitted with stroke. surgery performed. no complications.
+116,10116,Discharge summary,The patient was admitted with diabetes. underwent stent placement. scheduled for follow-up.
+117,10117,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. discharged in stable condition.
+118,10118,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. expired during hospital stay.
+119,10119,Discharge summary,The patient was admitted with diabetes. managed with insulin. transferred to ICU.
+120,10120,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. recovered fully.
+121,10121,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. transferred to ICU.
+122,10122,Discharge summary,The patient was admitted with appendicitis. managed with insulin. recovered fully.
+123,10123,Discharge summary,The patient was admitted with sepsis. administered IV fluids. requires long-term care.
+124,10124,Discharge summary,The patient was admitted with COPD. administered IV fluids. transferred to ICU.
+125,10125,Discharge summary,The patient was admitted with COPD. blood transfusion given. scheduled for follow-up.
+126,10126,Discharge summary,The patient was admitted with stroke. received dialysis. discharged in stable condition.
+127,10127,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. discharged in stable condition.
+128,10128,Discharge summary,The patient was admitted with appendicitis. received dialysis. requires long-term care.
+129,10129,Discharge summary,The patient was admitted with hypertension. managed with insulin. scheduled for follow-up.
+130,10130,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. transferred to step-down unit.
+131,10131,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. discharged in stable condition.
+132,10132,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. requires long-term care.
+133,10133,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. transferred to step-down unit.
+134,10134,Discharge summary,The patient was admitted with diabetes. chemotherapy started. recovered fully.
+135,10135,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. no complications.
+136,10136,Discharge summary,The patient was admitted with heart failure. underwent stent placement. recovered fully.
+137,10137,Discharge summary,The patient was admitted with diabetes. chemotherapy started. transferred to ICU.
+138,10138,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. no complications.
+139,10139,Discharge summary,The patient was admitted with diabetes. managed with insulin. no complications.
+140,10140,Discharge summary,The patient was admitted with pneumonia. managed with insulin. discharged in stable condition.
+141,10141,Discharge summary,The patient was admitted with COPD. placed on ventilator. discharged to rehab.
+142,10142,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. transferred to ICU.
+143,10143,Discharge summary,The patient was admitted with stroke. placed on ventilator. discharged to rehab.
+144,10144,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. expired during hospital stay.
+145,10145,Discharge summary,The patient was admitted with kidney disease. surgery performed. expired during hospital stay.
+146,10146,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. scheduled for follow-up.
+147,10147,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. requires long-term care.
+148,10148,Discharge summary,The patient was admitted with stroke. treated with antibiotics. scheduled for follow-up.
+149,10149,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. discharged to rehab.
+150,10150,Discharge summary,The patient was admitted with stroke. administered IV fluids. transferred to ICU.
+151,10151,Discharge summary,The patient was admitted with sepsis. managed with insulin. expired during hospital stay.
+152,10152,Discharge summary,The patient was admitted with hypertension. blood transfusion given. discharged in stable condition.
+153,10153,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. requires long-term care.
+154,10154,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. requires long-term care.
+155,10155,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. discharged to rehab.
+156,10156,Discharge summary,The patient was admitted with COPD. started on beta-blockers. scheduled for follow-up.
+157,10157,Discharge summary,The patient was admitted with appendicitis. managed with insulin. no complications.
+158,10158,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. discharged to rehab.
+159,10159,Discharge summary,The patient was admitted with stroke. surgery performed. no complications.
+160,10160,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. discharged in stable condition.
+161,10161,Discharge summary,The patient was admitted with sepsis. blood transfusion given. discharged in stable condition.
+162,10162,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. discharged to rehab.
+163,10163,Discharge summary,The patient was admitted with COPD. underwent stent placement. transferred to step-down unit.
+164,10164,Discharge summary,The patient was admitted with pneumonia. received dialysis. recovered fully.
+165,10165,Discharge summary,The patient was admitted with hypertension. administered IV fluids. discharged in stable condition.
+166,10166,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. scheduled for follow-up.
+167,10167,Discharge summary,The patient was admitted with diabetes. underwent stent placement. recovered fully.
+168,10168,Discharge summary,The patient was admitted with hypertension. chemotherapy started. transferred to step-down unit.
+169,10169,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. discharged in stable condition.
+170,10170,Discharge summary,The patient was admitted with diabetes. surgery performed. transferred to step-down unit.
+171,10171,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. discharged in stable condition.
+172,10172,Discharge summary,The patient was admitted with pneumonia. managed with insulin. scheduled for follow-up.
+173,10173,Discharge summary,The patient was admitted with heart failure. placed on ventilator. transferred to ICU.
+174,10174,Discharge summary,The patient was admitted with hypertension. chemotherapy started. expired during hospital stay.
+175,10175,Discharge summary,The patient was admitted with sepsis. blood transfusion given. transferred to ICU.
+176,10176,Discharge summary,The patient was admitted with pneumonia. received dialysis. transferred to ICU.
+177,10177,Discharge summary,The patient was admitted with heart failure. managed with insulin. no complications.
+178,10178,Discharge summary,The patient was admitted with sepsis. placed on ventilator. recovered fully.
+179,10179,Discharge summary,The patient was admitted with COPD. treated with antibiotics. requires long-term care.
+180,10180,Discharge summary,The patient was admitted with kidney disease. received dialysis. recovered fully.
+181,10181,Discharge summary,The patient was admitted with COPD. started on beta-blockers. expired during hospital stay.
+182,10182,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. no complications.
+183,10183,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. discharged to rehab.
+184,10184,Discharge summary,The patient was admitted with COPD. underwent stent placement. requires long-term care.
+185,10185,Discharge summary,The patient was admitted with stroke. underwent stent placement. no complications.
+186,10186,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. recovered fully.
+187,10187,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. requires long-term care.
+188,10188,Discharge summary,The patient was admitted with appendicitis. received dialysis. requires long-term care.
+189,10189,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. recovered fully.
+190,10190,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. expired during hospital stay.
+191,10191,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. no complications.
+192,10192,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. scheduled for follow-up.
+193,10193,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. discharged to rehab.
+194,10194,Discharge summary,The patient was admitted with COPD. received dialysis. scheduled for follow-up.
+195,10195,Discharge summary,The patient was admitted with stroke. underwent stent placement. discharged in stable condition.
+196,10196,Discharge summary,The patient was admitted with heart failure. received dialysis. discharged to rehab.
+197,10197,Discharge summary,The patient was admitted with appendicitis. managed with insulin. transferred to ICU.
+198,10198,Discharge summary,The patient was admitted with stroke. surgery performed. recovered fully.
+199,10199,Discharge summary,The patient was admitted with sepsis. underwent stent placement. recovered fully.
+200,10200,Discharge summary,The patient was admitted with stroke. underwent stent placement. recovered fully.
+201,10201,Discharge summary,The patient was admitted with sepsis. managed with insulin. transferred to ICU.
+202,10202,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. discharged in stable condition.
+203,10203,Discharge summary,The patient was admitted with kidney disease. surgery performed. expired during hospital stay.
+204,10204,Discharge summary,The patient was admitted with COPD. treated with antibiotics. expired during hospital stay.
+205,10205,Discharge summary,The patient was admitted with diabetes. administered IV fluids. recovered fully.
+206,10206,Discharge summary,The patient was admitted with sepsis. blood transfusion given. transferred to ICU.
+207,10207,Discharge summary,The patient was admitted with sepsis. managed with insulin. discharged to rehab.
+208,10208,Discharge summary,The patient was admitted with heart failure. chemotherapy started. discharged in stable condition.
+209,10209,Discharge summary,The patient was admitted with sepsis. chemotherapy started. requires long-term care.
+210,10210,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. scheduled for follow-up.
+211,10211,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. expired during hospital stay.
+212,10212,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. recovered fully.
+213,10213,Discharge summary,The patient was admitted with heart failure. administered IV fluids. requires long-term care.
+214,10214,Discharge summary,The patient was admitted with stroke. chemotherapy started. discharged to rehab.
+215,10215,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. scheduled for follow-up.
+216,10216,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. requires long-term care.
+217,10217,Discharge summary,The patient was admitted with heart failure. blood transfusion given. recovered fully.
+218,10218,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. discharged in stable condition.
+219,10219,Discharge summary,The patient was admitted with kidney disease. surgery performed. transferred to step-down unit.
+220,10220,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. transferred to ICU.
+221,10221,Discharge summary,The patient was admitted with hypertension. underwent stent placement. discharged to rehab.
+222,10222,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. discharged in stable condition.
+223,10223,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to ICU.
+224,10224,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. discharged to rehab.
+225,10225,Discharge summary,The patient was admitted with hypertension. chemotherapy started. transferred to ICU.
+226,10226,Discharge summary,The patient was admitted with COPD. treated with antibiotics. recovered fully.
+227,10227,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. transferred to step-down unit.
+228,10228,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. transferred to step-down unit.
+229,10229,Discharge summary,The patient was admitted with hypertension. blood transfusion given. expired during hospital stay.
+230,10230,Discharge summary,The patient was admitted with sepsis. managed with insulin. expired during hospital stay.
+231,10231,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. recovered fully.
+232,10232,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. recovered fully.
+233,10233,Discharge summary,The patient was admitted with pneumonia. surgery performed. recovered fully.
+234,10234,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. requires long-term care.
+235,10235,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. transferred to step-down unit.
+236,10236,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. scheduled for follow-up.
+237,10237,Discharge summary,The patient was admitted with heart failure. underwent stent placement. discharged in stable condition.
+238,10238,Discharge summary,The patient was admitted with diabetes. received dialysis. discharged to rehab.
+239,10239,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. scheduled for follow-up.
+240,10240,Discharge summary,The patient was admitted with heart failure. received dialysis. scheduled for follow-up.
+241,10241,Discharge summary,The patient was admitted with COPD. chemotherapy started. no complications.
+242,10242,Discharge summary,The patient was admitted with stroke. blood transfusion given. recovered fully.
+243,10243,Discharge summary,The patient was admitted with heart failure. surgery performed. scheduled for follow-up.
+244,10244,Discharge summary,The patient was admitted with sepsis. chemotherapy started. expired during hospital stay.
+245,10245,Discharge summary,The patient was admitted with diabetes. underwent stent placement. discharged to rehab.
+246,10246,Discharge summary,The patient was admitted with stroke. blood transfusion given. transferred to step-down unit.
+247,10247,Discharge summary,The patient was admitted with sepsis. received dialysis. scheduled for follow-up.
+248,10248,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. discharged in stable condition.
+249,10249,Discharge summary,The patient was admitted with hypertension. placed on ventilator. discharged in stable condition.
+250,10250,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. recovered fully.
+251,10251,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to ICU.
+252,10252,Discharge summary,The patient was admitted with stroke. blood transfusion given. discharged to rehab.
+253,10253,Discharge summary,The patient was admitted with COPD. received dialysis. recovered fully.
+254,10254,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. requires long-term care.
+255,10255,Discharge summary,The patient was admitted with sepsis. underwent stent placement. requires long-term care.
+256,10256,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. recovered fully.
+257,10257,Discharge summary,The patient was admitted with hypertension. managed with insulin. discharged in stable condition.
+258,10258,Discharge summary,The patient was admitted with sepsis. placed on ventilator. scheduled for follow-up.
+259,10259,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. transferred to step-down unit.
+260,10260,Discharge summary,The patient was admitted with COPD. placed on ventilator. scheduled for follow-up.
+261,10261,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged to rehab.
+262,10262,Discharge summary,The patient was admitted with appendicitis. received dialysis. transferred to step-down unit.
+263,10263,Discharge summary,The patient was admitted with stroke. started on beta-blockers. transferred to ICU.
+264,10264,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. scheduled for follow-up.
+265,10265,Discharge summary,The patient was admitted with COPD. underwent stent placement. no complications.
+266,10266,Discharge summary,The patient was admitted with appendicitis. received dialysis. discharged to rehab.
+267,10267,Discharge summary,The patient was admitted with COPD. administered IV fluids. transferred to step-down unit.
+268,10268,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. recovered fully.
+269,10269,Discharge summary,The patient was admitted with stroke. treated with antibiotics. no complications.
+270,10270,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. expired during hospital stay.
+271,10271,Discharge summary,The patient was admitted with heart failure. surgery performed. scheduled for follow-up.
+272,10272,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. transferred to ICU.
+273,10273,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. no complications.
+274,10274,Discharge summary,The patient was admitted with sepsis. chemotherapy started. discharged to rehab.
+275,10275,Discharge summary,The patient was admitted with diabetes. underwent stent placement. discharged in stable condition.
+276,10276,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. transferred to step-down unit.
+277,10277,Discharge summary,The patient was admitted with hypertension. chemotherapy started. transferred to ICU.
+278,10278,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. discharged in stable condition.
+279,10279,Discharge summary,The patient was admitted with heart failure. blood transfusion given. no complications.
+280,10280,Discharge summary,The patient was admitted with COPD. blood transfusion given. no complications.
+281,10281,Discharge summary,The patient was admitted with sepsis. underwent stent placement. no complications.
+282,10282,Discharge summary,The patient was admitted with sepsis. managed with insulin. transferred to ICU.
+283,10283,Discharge summary,The patient was admitted with diabetes. blood transfusion given. transferred to ICU.
+284,10284,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. expired during hospital stay.
+285,10285,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. discharged to rehab.
+286,10286,Discharge summary,The patient was admitted with sepsis. managed with insulin. expired during hospital stay.
+287,10287,Discharge summary,The patient was admitted with sepsis. surgery performed. expired during hospital stay.
+288,10288,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. expired during hospital stay.
+289,10289,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged to rehab.
+290,10290,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. discharged in stable condition.
+291,10291,Discharge summary,The patient was admitted with sepsis. surgery performed. discharged in stable condition.
+292,10292,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. recovered fully.
+293,10293,Discharge summary,The patient was admitted with hypertension. administered IV fluids. transferred to ICU.
+294,10294,Discharge summary,The patient was admitted with sepsis. blood transfusion given. requires long-term care.
+295,10295,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. discharged in stable condition.
+296,10296,Discharge summary,The patient was admitted with COPD. blood transfusion given. scheduled for follow-up.
+297,10297,Discharge summary,The patient was admitted with stroke. placed on ventilator. transferred to ICU.
+298,10298,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. recovered fully.
+299,10299,Discharge summary,The patient was admitted with appendicitis. received dialysis. discharged in stable condition.
+300,10300,Discharge summary,The patient was admitted with COPD. placed on ventilator. expired during hospital stay.
+301,10301,Discharge summary,The patient was admitted with sepsis. managed with insulin. recovered fully.
+302,10302,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. discharged in stable condition.
+303,10303,Discharge summary,The patient was admitted with stroke. treated with antibiotics. expired during hospital stay.
+304,10304,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. recovered fully.
+305,10305,Discharge summary,The patient was admitted with kidney disease. surgery performed. transferred to step-down unit.
+306,10306,Discharge summary,The patient was admitted with COPD. administered IV fluids. discharged to rehab.
+307,10307,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. expired during hospital stay.
+308,10308,Discharge summary,The patient was admitted with stroke. blood transfusion given. requires long-term care.
+309,10309,Discharge summary,The patient was admitted with stroke. received dialysis. no complications.
+310,10310,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. requires long-term care.
+311,10311,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. recovered fully.
+312,10312,Discharge summary,The patient was admitted with heart failure. received dialysis. discharged to rehab.
+313,10313,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. discharged to rehab.
+314,10314,Discharge summary,The patient was admitted with kidney disease. surgery performed. discharged to rehab.
+315,10315,Discharge summary,The patient was admitted with diabetes. received dialysis. transferred to ICU.
+316,10316,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. transferred to step-down unit.
+317,10317,Discharge summary,The patient was admitted with COPD. administered IV fluids. expired during hospital stay.
+318,10318,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. discharged in stable condition.
+319,10319,Discharge summary,The patient was admitted with sepsis. placed on ventilator. scheduled for follow-up.
+320,10320,Discharge summary,The patient was admitted with COPD. started on beta-blockers. discharged in stable condition.
+321,10321,Discharge summary,The patient was admitted with heart failure. administered IV fluids. requires long-term care.
+322,10322,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. no complications.
+323,10323,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. scheduled for follow-up.
+324,10324,Discharge summary,The patient was admitted with hypertension. received dialysis. scheduled for follow-up.
+325,10325,Discharge summary,The patient was admitted with COPD. placed on ventilator. requires long-term care.
+326,10326,Discharge summary,The patient was admitted with heart failure. managed with insulin. transferred to ICU.
+327,10327,Discharge summary,The patient was admitted with kidney disease. received dialysis. expired during hospital stay.
+328,10328,Discharge summary,The patient was admitted with sepsis. surgery performed. expired during hospital stay.
+329,10329,Discharge summary,The patient was admitted with COPD. administered IV fluids. discharged in stable condition.
+330,10330,Discharge summary,The patient was admitted with appendicitis. surgery performed. discharged in stable condition.
+331,10331,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. recovered fully.
+332,10332,Discharge summary,The patient was admitted with diabetes. underwent stent placement. transferred to ICU.
+333,10333,Discharge summary,The patient was admitted with stroke. surgery performed. discharged to rehab.
+334,10334,Discharge summary,The patient was admitted with heart failure. chemotherapy started. discharged in stable condition.
+335,10335,Discharge summary,The patient was admitted with stroke. started on beta-blockers. recovered fully.
+336,10336,Discharge summary,The patient was admitted with COPD. surgery performed. transferred to ICU.
+337,10337,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to ICU.
+338,10338,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. transferred to step-down unit.
+339,10339,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. scheduled for follow-up.
+340,10340,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. recovered fully.
+341,10341,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. discharged in stable condition.
+342,10342,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to step-down unit.
+343,10343,Discharge summary,The patient was admitted with stroke. chemotherapy started. discharged in stable condition.
+344,10344,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. expired during hospital stay.
+345,10345,Discharge summary,The patient was admitted with sepsis. received dialysis. scheduled for follow-up.
+346,10346,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. transferred to step-down unit.
+347,10347,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. no complications.
+348,10348,Discharge summary,The patient was admitted with diabetes. managed with insulin. scheduled for follow-up.
+349,10349,Discharge summary,The patient was admitted with sepsis. received dialysis. expired during hospital stay.
+350,10350,Discharge summary,The patient was admitted with COPD. blood transfusion given. discharged in stable condition.
+351,10351,Discharge summary,The patient was admitted with kidney disease. surgery performed. requires long-term care.
+352,10352,Discharge summary,The patient was admitted with hypertension. administered IV fluids. transferred to step-down unit.
+353,10353,Discharge summary,The patient was admitted with hypertension. placed on ventilator. requires long-term care.
+354,10354,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. no complications.
+355,10355,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. expired during hospital stay.
+356,10356,Discharge summary,The patient was admitted with diabetes. received dialysis. discharged to rehab.
+357,10357,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. recovered fully.
+358,10358,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. discharged to rehab.
+359,10359,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. discharged to rehab.
+360,10360,Discharge summary,The patient was admitted with heart failure. chemotherapy started. discharged in stable condition.
+361,10361,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to ICU.
+362,10362,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. requires long-term care.
+363,10363,Discharge summary,The patient was admitted with stroke. received dialysis. discharged to rehab.
+364,10364,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. no complications.
+365,10365,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. expired during hospital stay.
+366,10366,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. discharged in stable condition.
+367,10367,Discharge summary,The patient was admitted with diabetes. underwent stent placement. expired during hospital stay.
+368,10368,Discharge summary,The patient was admitted with sepsis. chemotherapy started. transferred to step-down unit.
+369,10369,Discharge summary,The patient was admitted with stroke. placed on ventilator. expired during hospital stay.
+370,10370,Discharge summary,The patient was admitted with stroke. surgery performed. transferred to step-down unit.
+371,10371,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. discharged to rehab.
+372,10372,Discharge summary,The patient was admitted with sepsis. managed with insulin. transferred to ICU.
+373,10373,Discharge summary,The patient was admitted with sepsis. placed on ventilator. transferred to step-down unit.
+374,10374,Discharge summary,The patient was admitted with appendicitis. managed with insulin. transferred to ICU.
+375,10375,Discharge summary,The patient was admitted with heart failure. received dialysis. no complications.
+376,10376,Discharge summary,The patient was admitted with sepsis. administered IV fluids. transferred to step-down unit.
+377,10377,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. transferred to ICU.
+378,10378,Discharge summary,The patient was admitted with heart failure. placed on ventilator. requires long-term care.
+379,10379,Discharge summary,The patient was admitted with stroke. treated with antibiotics. expired during hospital stay.
+380,10380,Discharge summary,The patient was admitted with COPD. started on beta-blockers. requires long-term care.
+381,10381,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. discharged to rehab.
+382,10382,Discharge summary,The patient was admitted with stroke. chemotherapy started. expired during hospital stay.
+383,10383,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. scheduled for follow-up.
+384,10384,Discharge summary,The patient was admitted with sepsis. underwent stent placement. recovered fully.
+385,10385,Discharge summary,The patient was admitted with stroke. placed on ventilator. recovered fully.
+386,10386,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. scheduled for follow-up.
+387,10387,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. recovered fully.
+388,10388,Discharge summary,The patient was admitted with COPD. placed on ventilator. no complications.
+389,10389,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. transferred to ICU.
+390,10390,Discharge summary,The patient was admitted with hypertension. placed on ventilator. expired during hospital stay.
+391,10391,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. scheduled for follow-up.
+392,10392,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to ICU.
+393,10393,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. requires long-term care.
+394,10394,Discharge summary,The patient was admitted with hypertension. blood transfusion given. no complications.
+395,10395,Discharge summary,The patient was admitted with sepsis. surgery performed. requires long-term care.
+396,10396,Discharge summary,The patient was admitted with pneumonia. received dialysis. discharged to rehab.
+397,10397,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. recovered fully.
+398,10398,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. discharged in stable condition.
+399,10399,Discharge summary,The patient was admitted with COPD. received dialysis. requires long-term care.
+400,10400,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. transferred to ICU.
+401,10401,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. expired during hospital stay.
+402,10402,Discharge summary,The patient was admitted with COPD. chemotherapy started. recovered fully.
+403,10403,Discharge summary,The patient was admitted with kidney disease. received dialysis. discharged in stable condition.
+404,10404,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. expired during hospital stay.
+405,10405,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. no complications.
+406,10406,Discharge summary,The patient was admitted with COPD. treated with antibiotics. transferred to step-down unit.
+407,10407,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. scheduled for follow-up.
+408,10408,Discharge summary,The patient was admitted with hypertension. blood transfusion given. discharged in stable condition.
+409,10409,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. no complications.
+410,10410,Discharge summary,The patient was admitted with COPD. treated with antibiotics. expired during hospital stay.
+411,10411,Discharge summary,The patient was admitted with COPD. chemotherapy started. scheduled for follow-up.
+412,10412,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. transferred to ICU.
+413,10413,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. discharged to rehab.
+414,10414,Discharge summary,The patient was admitted with heart failure. administered IV fluids. transferred to step-down unit.
+415,10415,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. expired during hospital stay.
+416,10416,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. expired during hospital stay.
+417,10417,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. discharged to rehab.
+418,10418,Discharge summary,The patient was admitted with hypertension. blood transfusion given. expired during hospital stay.
+419,10419,Discharge summary,The patient was admitted with stroke. managed with insulin. discharged in stable condition.
+420,10420,Discharge summary,The patient was admitted with pneumonia. received dialysis. recovered fully.
+421,10421,Discharge summary,The patient was admitted with sepsis. underwent stent placement. recovered fully.
+422,10422,Discharge summary,The patient was admitted with sepsis. surgery performed. transferred to ICU.
+423,10423,Discharge summary,The patient was admitted with diabetes. surgery performed. transferred to step-down unit.
+424,10424,Discharge summary,The patient was admitted with COPD. treated with antibiotics. scheduled for follow-up.
+425,10425,Discharge summary,The patient was admitted with pneumonia. received dialysis. transferred to ICU.
+426,10426,Discharge summary,The patient was admitted with diabetes. chemotherapy started. expired during hospital stay.
+427,10427,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. transferred to step-down unit.
+428,10428,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. no complications.
+429,10429,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. scheduled for follow-up.
+430,10430,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. requires long-term care.
+431,10431,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged to rehab.
+432,10432,Discharge summary,The patient was admitted with appendicitis. received dialysis. recovered fully.
+433,10433,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. transferred to step-down unit.
+434,10434,Discharge summary,The patient was admitted with pneumonia. surgery performed. discharged to rehab.
+435,10435,Discharge summary,The patient was admitted with hypertension. underwent stent placement. expired during hospital stay.
+436,10436,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. recovered fully.
+437,10437,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. scheduled for follow-up.
+438,10438,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. transferred to ICU.
+439,10439,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. scheduled for follow-up.
+440,10440,Discharge summary,The patient was admitted with stroke. received dialysis. no complications.
+441,10441,Discharge summary,The patient was admitted with appendicitis. managed with insulin. scheduled for follow-up.
+442,10442,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. no complications.
+443,10443,Discharge summary,The patient was admitted with diabetes. blood transfusion given. transferred to ICU.
+444,10444,Discharge summary,The patient was admitted with appendicitis. surgery performed. expired during hospital stay.
+445,10445,Discharge summary,The patient was admitted with diabetes. received dialysis. scheduled for follow-up.
+446,10446,Discharge summary,The patient was admitted with diabetes. blood transfusion given. no complications.
+447,10447,Discharge summary,The patient was admitted with heart failure. managed with insulin. discharged in stable condition.
+448,10448,Discharge summary,The patient was admitted with sepsis. blood transfusion given. discharged in stable condition.
+449,10449,Discharge summary,The patient was admitted with stroke. surgery performed. discharged in stable condition.
+450,10450,Discharge summary,The patient was admitted with stroke. surgery performed. expired during hospital stay.
+451,10451,Discharge summary,The patient was admitted with diabetes. chemotherapy started. discharged to rehab.
+452,10452,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. transferred to step-down unit.
+453,10453,Discharge summary,The patient was admitted with sepsis. chemotherapy started. discharged to rehab.
+454,10454,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. scheduled for follow-up.
+455,10455,Discharge summary,The patient was admitted with hypertension. placed on ventilator. recovered fully.
+456,10456,Discharge summary,The patient was admitted with hypertension. administered IV fluids. transferred to ICU.
+457,10457,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. requires long-term care.
+458,10458,Discharge summary,The patient was admitted with appendicitis. surgery performed. discharged in stable condition.
+459,10459,Discharge summary,The patient was admitted with COPD. received dialysis. no complications.
+460,10460,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. transferred to step-down unit.
+461,10461,Discharge summary,The patient was admitted with sepsis. chemotherapy started. transferred to step-down unit.
+462,10462,Discharge summary,The patient was admitted with hypertension. blood transfusion given. transferred to ICU.
+463,10463,Discharge summary,The patient was admitted with stroke. managed with insulin. transferred to ICU.
+464,10464,Discharge summary,The patient was admitted with stroke. received dialysis. transferred to ICU.
+465,10465,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. requires long-term care.
+466,10466,Discharge summary,The patient was admitted with diabetes. administered IV fluids. requires long-term care.
+467,10467,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. discharged to rehab.
+468,10468,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. discharged to rehab.
+469,10469,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. recovered fully.
+470,10470,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. expired during hospital stay.
+471,10471,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. discharged in stable condition.
+472,10472,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. transferred to step-down unit.
+473,10473,Discharge summary,The patient was admitted with heart failure. underwent stent placement. requires long-term care.
+474,10474,Discharge summary,The patient was admitted with diabetes. administered IV fluids. discharged to rehab.
+475,10475,Discharge summary,The patient was admitted with COPD. administered IV fluids. no complications.
+476,10476,Discharge summary,The patient was admitted with diabetes. placed on ventilator. expired during hospital stay.
+477,10477,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to ICU.
+478,10478,Discharge summary,The patient was admitted with diabetes. received dialysis. transferred to step-down unit.
+479,10479,Discharge summary,The patient was admitted with heart failure. placed on ventilator. no complications.
+480,10480,Discharge summary,The patient was admitted with hypertension. managed with insulin. requires long-term care.
+481,10481,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. recovered fully.
+482,10482,Discharge summary,The patient was admitted with heart failure. blood transfusion given. scheduled for follow-up.
+483,10483,Discharge summary,The patient was admitted with COPD. administered IV fluids. no complications.
+484,10484,Discharge summary,The patient was admitted with kidney disease. received dialysis. no complications.
+485,10485,Discharge summary,The patient was admitted with COPD. blood transfusion given. recovered fully.
+486,10486,Discharge summary,The patient was admitted with kidney disease. surgery performed. discharged to rehab.
+487,10487,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. expired during hospital stay.
+488,10488,Discharge summary,The patient was admitted with hypertension. blood transfusion given. transferred to step-down unit.
+489,10489,Discharge summary,The patient was admitted with heart failure. administered IV fluids. discharged in stable condition.
+490,10490,Discharge summary,The patient was admitted with sepsis. surgery performed. expired during hospital stay.
+491,10491,Discharge summary,The patient was admitted with heart failure. underwent stent placement. discharged to rehab.
+492,10492,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. scheduled for follow-up.
+493,10493,Discharge summary,The patient was admitted with hypertension. received dialysis. transferred to step-down unit.
+494,10494,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. recovered fully.
+495,10495,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. scheduled for follow-up.
+496,10496,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. transferred to ICU.
+497,10497,Discharge summary,The patient was admitted with diabetes. underwent stent placement. no complications.
+498,10498,Discharge summary,The patient was admitted with appendicitis. managed with insulin. discharged in stable condition.
+499,10499,Discharge summary,The patient was admitted with heart failure. underwent stent placement. requires long-term care.
+500,10500,Discharge summary,The patient was admitted with stroke. treated with antibiotics. transferred to ICU.
+501,10501,Discharge summary,The patient was admitted with stroke. surgery performed. requires long-term care.
+502,10502,Discharge summary,The patient was admitted with hypertension. underwent stent placement. scheduled for follow-up.
+503,10503,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. no complications.
+504,10504,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. discharged in stable condition.
+505,10505,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to ICU.
+506,10506,Discharge summary,The patient was admitted with kidney disease. received dialysis. recovered fully.
+507,10507,Discharge summary,The patient was admitted with hypertension. placed on ventilator. transferred to ICU.
+508,10508,Discharge summary,The patient was admitted with COPD. received dialysis. transferred to step-down unit.
+509,10509,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. expired during hospital stay.
+510,10510,Discharge summary,The patient was admitted with hypertension. administered IV fluids. discharged to rehab.
+511,10511,Discharge summary,The patient was admitted with sepsis. received dialysis. discharged in stable condition.
+512,10512,Discharge summary,The patient was admitted with COPD. surgery performed. no complications.
+513,10513,Discharge summary,The patient was admitted with stroke. chemotherapy started. transferred to ICU.
+514,10514,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. no complications.
+515,10515,Discharge summary,The patient was admitted with heart failure. received dialysis. scheduled for follow-up.
+516,10516,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. scheduled for follow-up.
+517,10517,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. recovered fully.
+518,10518,Discharge summary,The patient was admitted with sepsis. underwent stent placement. recovered fully.
+519,10519,Discharge summary,The patient was admitted with stroke. started on beta-blockers. transferred to ICU.
+520,10520,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. transferred to ICU.
+521,10521,Discharge summary,The patient was admitted with COPD. received dialysis. no complications.
+522,10522,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. discharged to rehab.
+523,10523,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. transferred to step-down unit.
+524,10524,Discharge summary,The patient was admitted with COPD. surgery performed. transferred to step-down unit.
+525,10525,Discharge summary,The patient was admitted with COPD. started on beta-blockers. recovered fully.
+526,10526,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. expired during hospital stay.
+527,10527,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. discharged in stable condition.
+528,10528,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. expired during hospital stay.
+529,10529,Discharge summary,The patient was admitted with kidney disease. surgery performed. transferred to ICU.
+530,10530,Discharge summary,The patient was admitted with stroke. received dialysis. requires long-term care.
+531,10531,Discharge summary,The patient was admitted with heart failure. chemotherapy started. transferred to step-down unit.
+532,10532,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. requires long-term care.
+533,10533,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. no complications.
+534,10534,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. scheduled for follow-up.
+535,10535,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. discharged to rehab.
+536,10536,Discharge summary,The patient was admitted with diabetes. surgery performed. discharged in stable condition.
+537,10537,Discharge summary,The patient was admitted with pneumonia. received dialysis. recovered fully.
+538,10538,Discharge summary,The patient was admitted with stroke. chemotherapy started. transferred to ICU.
+539,10539,Discharge summary,The patient was admitted with hypertension. received dialysis. expired during hospital stay.
+540,10540,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. scheduled for follow-up.
+541,10541,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. recovered fully.
+542,10542,Discharge summary,The patient was admitted with diabetes. blood transfusion given. expired during hospital stay.
+543,10543,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. no complications.
+544,10544,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. expired during hospital stay.
+545,10545,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. discharged to rehab.
+546,10546,Discharge summary,The patient was admitted with stroke. placed on ventilator. scheduled for follow-up.
+547,10547,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. discharged to rehab.
+548,10548,Discharge summary,The patient was admitted with stroke. blood transfusion given. transferred to step-down unit.
+549,10549,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. requires long-term care.
+550,10550,Discharge summary,The patient was admitted with diabetes. surgery performed. requires long-term care.
+551,10551,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. requires long-term care.
+552,10552,Discharge summary,The patient was admitted with sepsis. surgery performed. discharged in stable condition.
+553,10553,Discharge summary,The patient was admitted with heart failure. blood transfusion given. requires long-term care.
+554,10554,Discharge summary,The patient was admitted with stroke. administered IV fluids. requires long-term care.
+555,10555,Discharge summary,The patient was admitted with hypertension. placed on ventilator. no complications.
+556,10556,Discharge summary,The patient was admitted with COPD. surgery performed. requires long-term care.
+557,10557,Discharge summary,The patient was admitted with COPD. administered IV fluids. recovered fully.
+558,10558,Discharge summary,The patient was admitted with appendicitis. surgery performed. transferred to ICU.
+559,10559,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. transferred to step-down unit.
+560,10560,Discharge summary,The patient was admitted with sepsis. managed with insulin. transferred to step-down unit.
+561,10561,Discharge summary,The patient was admitted with heart failure. chemotherapy started. requires long-term care.
+562,10562,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. discharged to rehab.
+563,10563,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. expired during hospital stay.
+564,10564,Discharge summary,The patient was admitted with hypertension. underwent stent placement. transferred to ICU.
+565,10565,Discharge summary,The patient was admitted with stroke. surgery performed. transferred to ICU.
+566,10566,Discharge summary,The patient was admitted with pneumonia. received dialysis. scheduled for follow-up.
+567,10567,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. transferred to step-down unit.
+568,10568,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. transferred to step-down unit.
+569,10569,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. requires long-term care.
+570,10570,Discharge summary,The patient was admitted with diabetes. managed with insulin. recovered fully.
+571,10571,Discharge summary,The patient was admitted with COPD. received dialysis. expired during hospital stay.
+572,10572,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. requires long-term care.
+573,10573,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. scheduled for follow-up.
+574,10574,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. discharged to rehab.
+575,10575,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. recovered fully.
+576,10576,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. recovered fully.
+577,10577,Discharge summary,The patient was admitted with COPD. underwent stent placement. requires long-term care.
+578,10578,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. requires long-term care.
+579,10579,Discharge summary,The patient was admitted with sepsis. blood transfusion given. transferred to step-down unit.
+580,10580,Discharge summary,The patient was admitted with appendicitis. surgery performed. transferred to ICU.
+581,10581,Discharge summary,The patient was admitted with sepsis. managed with insulin. discharged in stable condition.
+582,10582,Discharge summary,The patient was admitted with heart failure. underwent stent placement. no complications.
+583,10583,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. recovered fully.
+584,10584,Discharge summary,The patient was admitted with pneumonia. managed with insulin. expired during hospital stay.
+585,10585,Discharge summary,The patient was admitted with kidney disease. received dialysis. no complications.
+586,10586,Discharge summary,The patient was admitted with diabetes. surgery performed. scheduled for follow-up.
+587,10587,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. discharged to rehab.
+588,10588,Discharge summary,The patient was admitted with COPD. surgery performed. discharged to rehab.
+589,10589,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. transferred to step-down unit.
+590,10590,Discharge summary,The patient was admitted with myocardial infarction. blood transfusion given. transferred to step-down unit.
+591,10591,Discharge summary,The patient was admitted with kidney disease. received dialysis. transferred to ICU.
+592,10592,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. recovered fully.
+593,10593,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. transferred to ICU.
+594,10594,Discharge summary,The patient was admitted with COPD. received dialysis. discharged in stable condition.
+595,10595,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. scheduled for follow-up.
+596,10596,Discharge summary,The patient was admitted with stroke. blood transfusion given. expired during hospital stay.
+597,10597,Discharge summary,The patient was admitted with sepsis. chemotherapy started. expired during hospital stay.
+598,10598,Discharge summary,The patient was admitted with COPD. received dialysis. scheduled for follow-up.
+599,10599,Discharge summary,The patient was admitted with sepsis. surgery performed. scheduled for follow-up.
+600,10600,Discharge summary,The patient was admitted with COPD. chemotherapy started. recovered fully.
+601,10601,Discharge summary,The patient was admitted with diabetes. surgery performed. discharged to rehab.
+602,10602,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. requires long-term care.
+603,10603,Discharge summary,The patient was admitted with heart failure. administered IV fluids. discharged to rehab.
+604,10604,Discharge summary,The patient was admitted with hypertension. managed with insulin. transferred to ICU.
+605,10605,Discharge summary,The patient was admitted with hypertension. blood transfusion given. expired during hospital stay.
+606,10606,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. transferred to ICU.
+607,10607,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. expired during hospital stay.
+608,10608,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. discharged to rehab.
+609,10609,Discharge summary,The patient was admitted with COPD. started on beta-blockers. expired during hospital stay.
+610,10610,Discharge summary,The patient was admitted with COPD. treated with antibiotics. transferred to step-down unit.
+611,10611,Discharge summary,The patient was admitted with hypertension. chemotherapy started. requires long-term care.
+612,10612,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. expired during hospital stay.
+613,10613,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. discharged in stable condition.
+614,10614,Discharge summary,The patient was admitted with COPD. managed with insulin. discharged to rehab.
+615,10615,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. requires long-term care.
+616,10616,Discharge summary,The patient was admitted with heart failure. surgery performed. recovered fully.
+617,10617,Discharge summary,The patient was admitted with heart failure. managed with insulin. recovered fully.
+618,10618,Discharge summary,The patient was admitted with COPD. started on beta-blockers. scheduled for follow-up.
+619,10619,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. recovered fully.
+620,10620,Discharge summary,The patient was admitted with kidney disease. surgery performed. transferred to step-down unit.
+621,10621,Discharge summary,The patient was admitted with hypertension. administered IV fluids. scheduled for follow-up.
+622,10622,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. scheduled for follow-up.
+623,10623,Discharge summary,The patient was admitted with hypertension. placed on ventilator. discharged to rehab.
+624,10624,Discharge summary,The patient was admitted with COPD. administered IV fluids. expired during hospital stay.
+625,10625,Discharge summary,The patient was admitted with COPD. administered IV fluids. expired during hospital stay.
+626,10626,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. scheduled for follow-up.
+627,10627,Discharge summary,The patient was admitted with sepsis. managed with insulin. discharged to rehab.
+628,10628,Discharge summary,The patient was admitted with sepsis. surgery performed. requires long-term care.
+629,10629,Discharge summary,The patient was admitted with hypertension. chemotherapy started. discharged to rehab.
+630,10630,Discharge summary,The patient was admitted with COPD. blood transfusion given. scheduled for follow-up.
+631,10631,Discharge summary,The patient was admitted with heart failure. treated with antibiotics. expired during hospital stay.
+632,10632,Discharge summary,The patient was admitted with stroke. surgery performed. expired during hospital stay.
+633,10633,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. discharged in stable condition.
+634,10634,Discharge summary,The patient was admitted with hypertension. chemotherapy started. recovered fully.
+635,10635,Discharge summary,The patient was admitted with appendicitis. managed with insulin. scheduled for follow-up.
+636,10636,Discharge summary,The patient was admitted with heart failure. surgery performed. discharged in stable condition.
+637,10637,Discharge summary,The patient was admitted with stroke. administered IV fluids. requires long-term care.
+638,10638,Discharge summary,The patient was admitted with hypertension. blood transfusion given. discharged to rehab.
+639,10639,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. discharged in stable condition.
+640,10640,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. transferred to step-down unit.
+641,10641,Discharge summary,The patient was admitted with sepsis. managed with insulin. requires long-term care.
+642,10642,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. no complications.
+643,10643,Discharge summary,The patient was admitted with sepsis. received dialysis. discharged to rehab.
+644,10644,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. expired during hospital stay.
+645,10645,Discharge summary,The patient was admitted with appendicitis. chemotherapy started. expired during hospital stay.
+646,10646,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. scheduled for follow-up.
+647,10647,Discharge summary,The patient was admitted with hypertension. chemotherapy started. transferred to step-down unit.
+648,10648,Discharge summary,The patient was admitted with COPD. received dialysis. expired during hospital stay.
+649,10649,Discharge summary,The patient was admitted with pneumonia. managed with insulin. discharged to rehab.
+650,10650,Discharge summary,The patient was admitted with diabetes. underwent stent placement. discharged to rehab.
+651,10651,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. no complications.
+652,10652,Discharge summary,The patient was admitted with appendicitis. received dialysis. expired during hospital stay.
+653,10653,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. discharged in stable condition.
+654,10654,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. recovered fully.
+655,10655,Discharge summary,The patient was admitted with COPD. surgery performed. recovered fully.
+656,10656,Discharge summary,The patient was admitted with hypertension. underwent stent placement. no complications.
+657,10657,Discharge summary,The patient was admitted with sepsis. blood transfusion given. recovered fully.
+658,10658,Discharge summary,The patient was admitted with sepsis. underwent stent placement. expired during hospital stay.
+659,10659,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. transferred to step-down unit.
+660,10660,Discharge summary,The patient was admitted with stroke. underwent stent placement. discharged to rehab.
+661,10661,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. discharged in stable condition.
+662,10662,Discharge summary,The patient was admitted with diabetes. received dialysis. expired during hospital stay.
+663,10663,Discharge summary,The patient was admitted with heart failure. underwent stent placement. no complications.
+664,10664,Discharge summary,The patient was admitted with diabetes. chemotherapy started. scheduled for follow-up.
+665,10665,Discharge summary,The patient was admitted with heart failure. chemotherapy started. expired during hospital stay.
+666,10666,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. expired during hospital stay.
+667,10667,Discharge summary,The patient was admitted with stroke. administered IV fluids. transferred to step-down unit.
+668,10668,Discharge summary,The patient was admitted with sepsis. placed on ventilator. transferred to ICU.
+669,10669,Discharge summary,The patient was admitted with diabetes. surgery performed. recovered fully.
+670,10670,Discharge summary,The patient was admitted with diabetes. underwent stent placement. expired during hospital stay.
+671,10671,Discharge summary,The patient was admitted with COPD. chemotherapy started. discharged in stable condition.
+672,10672,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. scheduled for follow-up.
+673,10673,Discharge summary,The patient was admitted with stroke. chemotherapy started. transferred to ICU.
+674,10674,Discharge summary,The patient was admitted with heart failure. administered IV fluids. no complications.
+675,10675,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. scheduled for follow-up.
+676,10676,Discharge summary,The patient was admitted with sepsis. administered IV fluids. scheduled for follow-up.
+677,10677,Discharge summary,The patient was admitted with COPD. managed with insulin. requires long-term care.
+678,10678,Discharge summary,The patient was admitted with appendicitis. surgery performed. transferred to ICU.
+679,10679,Discharge summary,The patient was admitted with diabetes. administered IV fluids. discharged in stable condition.
+680,10680,Discharge summary,The patient was admitted with hypertension. managed with insulin. transferred to step-down unit.
+681,10681,Discharge summary,The patient was admitted with heart failure. administered IV fluids. transferred to ICU.
+682,10682,Discharge summary,The patient was admitted with sepsis. chemotherapy started. transferred to ICU.
+683,10683,Discharge summary,The patient was admitted with heart failure. surgery performed. no complications.
+684,10684,Discharge summary,The patient was admitted with heart failure. placed on ventilator. expired during hospital stay.
+685,10685,Discharge summary,The patient was admitted with sepsis. received dialysis. transferred to step-down unit.
+686,10686,Discharge summary,The patient was admitted with diabetes. administered IV fluids. discharged to rehab.
+687,10687,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. recovered fully.
+688,10688,Discharge summary,The patient was admitted with appendicitis. managed with insulin. discharged in stable condition.
+689,10689,Discharge summary,The patient was admitted with appendicitis. managed with insulin. transferred to ICU.
+690,10690,Discharge summary,The patient was admitted with COPD. received dialysis. discharged in stable condition.
+691,10691,Discharge summary,The patient was admitted with heart failure. underwent stent placement. discharged to rehab.
+692,10692,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. recovered fully.
+693,10693,Discharge summary,The patient was admitted with diabetes. surgery performed. transferred to ICU.
+694,10694,Discharge summary,The patient was admitted with stroke. placed on ventilator. expired during hospital stay.
+695,10695,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. scheduled for follow-up.
+696,10696,Discharge summary,The patient was admitted with heart failure. blood transfusion given. discharged to rehab.
+697,10697,Discharge summary,The patient was admitted with heart failure. chemotherapy started. expired during hospital stay.
+698,10698,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. expired during hospital stay.
+699,10699,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. transferred to step-down unit.
+700,10700,Discharge summary,The patient was admitted with heart failure. received dialysis. discharged in stable condition.
+701,10701,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. transferred to ICU.
+702,10702,Discharge summary,The patient was admitted with stroke. chemotherapy started. no complications.
+703,10703,Discharge summary,The patient was admitted with sepsis. received dialysis. expired during hospital stay.
+704,10704,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. expired during hospital stay.
+705,10705,Discharge summary,The patient was admitted with hypertension. administered IV fluids. discharged to rehab.
+706,10706,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. expired during hospital stay.
+707,10707,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. no complications.
+708,10708,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. scheduled for follow-up.
+709,10709,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. scheduled for follow-up.
+710,10710,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. no complications.
+711,10711,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. expired during hospital stay.
+712,10712,Discharge summary,The patient was admitted with diabetes. managed with insulin. discharged to rehab.
+713,10713,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. transferred to step-down unit.
+714,10714,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. transferred to step-down unit.
+715,10715,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. discharged to rehab.
+716,10716,Discharge summary,The patient was admitted with heart failure. underwent stent placement. requires long-term care.
+717,10717,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. expired during hospital stay.
+718,10718,Discharge summary,The patient was admitted with stroke. chemotherapy started. recovered fully.
+719,10719,Discharge summary,The patient was admitted with hypertension. chemotherapy started. requires long-term care.
+720,10720,Discharge summary,The patient was admitted with COPD. chemotherapy started. transferred to step-down unit.
+721,10721,Discharge summary,The patient was admitted with appendicitis. received dialysis. discharged to rehab.
+722,10722,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. recovered fully.
+723,10723,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged in stable condition.
+724,10724,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. scheduled for follow-up.
+725,10725,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. expired during hospital stay.
+726,10726,Discharge summary,The patient was admitted with heart failure. administered IV fluids. expired during hospital stay.
+727,10727,Discharge summary,The patient was admitted with diabetes. chemotherapy started. discharged in stable condition.
+728,10728,Discharge summary,The patient was admitted with stroke. started on beta-blockers. transferred to step-down unit.
+729,10729,Discharge summary,The patient was admitted with stroke. treated with antibiotics. requires long-term care.
+730,10730,Discharge summary,The patient was admitted with appendicitis. managed with insulin. discharged in stable condition.
+731,10731,Discharge summary,The patient was admitted with diabetes. placed on ventilator. transferred to ICU.
+732,10732,Discharge summary,The patient was admitted with diabetes. underwent stent placement. transferred to step-down unit.
+733,10733,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. discharged in stable condition.
+734,10734,Discharge summary,The patient was admitted with diabetes. chemotherapy started. recovered fully.
+735,10735,Discharge summary,The patient was admitted with COPD. treated with antibiotics. discharged to rehab.
+736,10736,Discharge summary,The patient was admitted with appendicitis. managed with insulin. recovered fully.
+737,10737,Discharge summary,The patient was admitted with pneumonia. managed with insulin. expired during hospital stay.
+738,10738,Discharge summary,The patient was admitted with hypertension. placed on ventilator. scheduled for follow-up.
+739,10739,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. discharged in stable condition.
+740,10740,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. discharged to rehab.
+741,10741,Discharge summary,The patient was admitted with hypertension. administered IV fluids. expired during hospital stay.
+742,10742,Discharge summary,The patient was admitted with sepsis. placed on ventilator. discharged in stable condition.
+743,10743,Discharge summary,The patient was admitted with sepsis. managed with insulin. recovered fully.
+744,10744,Discharge summary,The patient was admitted with stroke. chemotherapy started. discharged to rehab.
+745,10745,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. discharged to rehab.
+746,10746,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. recovered fully.
+747,10747,Discharge summary,The patient was admitted with COPD. received dialysis. expired during hospital stay.
+748,10748,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. expired during hospital stay.
+749,10749,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. transferred to ICU.
+750,10750,Discharge summary,The patient was admitted with COPD. underwent stent placement. discharged to rehab.
+751,10751,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. no complications.
+752,10752,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. requires long-term care.
+753,10753,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. discharged in stable condition.
+754,10754,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. requires long-term care.
+755,10755,Discharge summary,The patient was admitted with sepsis. received dialysis. scheduled for follow-up.
+756,10756,Discharge summary,The patient was admitted with appendicitis. received dialysis. expired during hospital stay.
+757,10757,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. transferred to ICU.
+758,10758,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. expired during hospital stay.
+759,10759,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. expired during hospital stay.
+760,10760,Discharge summary,The patient was admitted with diabetes. blood transfusion given. no complications.
+761,10761,Discharge summary,The patient was admitted with myocardial infarction. surgery performed. transferred to ICU.
+762,10762,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. expired during hospital stay.
+763,10763,Discharge summary,The patient was admitted with stroke. underwent stent placement. transferred to ICU.
+764,10764,Discharge summary,The patient was admitted with pneumonia. managed with insulin. scheduled for follow-up.
+765,10765,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. transferred to step-down unit.
+766,10766,Discharge summary,The patient was admitted with COPD. blood transfusion given. discharged in stable condition.
+767,10767,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. requires long-term care.
+768,10768,Discharge summary,The patient was admitted with sepsis. chemotherapy started. discharged in stable condition.
+769,10769,Discharge summary,The patient was admitted with heart failure. blood transfusion given. discharged to rehab.
+770,10770,Discharge summary,The patient was admitted with sepsis. blood transfusion given. discharged in stable condition.
+771,10771,Discharge summary,The patient was admitted with stroke. underwent stent placement. expired during hospital stay.
+772,10772,Discharge summary,The patient was admitted with appendicitis. received dialysis. transferred to step-down unit.
+773,10773,Discharge summary,The patient was admitted with diabetes. surgery performed. requires long-term care.
+774,10774,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. requires long-term care.
+775,10775,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. transferred to step-down unit.
+776,10776,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. requires long-term care.
+777,10777,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. transferred to step-down unit.
+778,10778,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. discharged in stable condition.
+779,10779,Discharge summary,The patient was admitted with diabetes. managed with insulin. expired during hospital stay.
+780,10780,Discharge summary,The patient was admitted with sepsis. surgery performed. transferred to ICU.
+781,10781,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. expired during hospital stay.
+782,10782,Discharge summary,The patient was admitted with heart failure. received dialysis. no complications.
+783,10783,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. transferred to step-down unit.
+784,10784,Discharge summary,The patient was admitted with diabetes. administered IV fluids. discharged in stable condition.
+785,10785,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. transferred to step-down unit.
+786,10786,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. discharged in stable condition.
+787,10787,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to step-down unit.
+788,10788,Discharge summary,The patient was admitted with stroke. received dialysis. scheduled for follow-up.
+789,10789,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. discharged in stable condition.
+790,10790,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. expired during hospital stay.
+791,10791,Discharge summary,The patient was admitted with sepsis. underwent stent placement. requires long-term care.
+792,10792,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. transferred to ICU.
+793,10793,Discharge summary,The patient was admitted with sepsis. blood transfusion given. expired during hospital stay.
+794,10794,Discharge summary,The patient was admitted with sepsis. managed with insulin. scheduled for follow-up.
+795,10795,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. discharged to rehab.
+796,10796,Discharge summary,The patient was admitted with pneumonia. received dialysis. transferred to ICU.
+797,10797,Discharge summary,The patient was admitted with sepsis. received dialysis. no complications.
+798,10798,Discharge summary,The patient was admitted with hypertension. surgery performed. discharged in stable condition.
+799,10799,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. transferred to step-down unit.
+800,10800,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. discharged in stable condition.
+801,10801,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. transferred to ICU.
+802,10802,Discharge summary,The patient was admitted with heart failure. blood transfusion given. recovered fully.
+803,10803,Discharge summary,The patient was admitted with COPD. blood transfusion given. scheduled for follow-up.
+804,10804,Discharge summary,The patient was admitted with sepsis. chemotherapy started. transferred to step-down unit.
+805,10805,Discharge summary,The patient was admitted with diabetes. administered IV fluids. recovered fully.
+806,10806,Discharge summary,The patient was admitted with stroke. administered IV fluids. transferred to ICU.
+807,10807,Discharge summary,The patient was admitted with heart failure. chemotherapy started. discharged in stable condition.
+808,10808,Discharge summary,The patient was admitted with pneumonia. treated with antibiotics. discharged to rehab.
+809,10809,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to step-down unit.
+810,10810,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. scheduled for follow-up.
+811,10811,Discharge summary,The patient was admitted with hypertension. chemotherapy started. discharged in stable condition.
+812,10812,Discharge summary,The patient was admitted with COPD. chemotherapy started. requires long-term care.
+813,10813,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. expired during hospital stay.
+814,10814,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. scheduled for follow-up.
+815,10815,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. no complications.
+816,10816,Discharge summary,The patient was admitted with appendicitis. managed with insulin. discharged to rehab.
+817,10817,Discharge summary,The patient was admitted with COPD. managed with insulin. transferred to ICU.
+818,10818,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. recovered fully.
+819,10819,Discharge summary,The patient was admitted with stroke. blood transfusion given. scheduled for follow-up.
+820,10820,Discharge summary,The patient was admitted with appendicitis. surgery performed. scheduled for follow-up.
+821,10821,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. no complications.
+822,10822,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. scheduled for follow-up.
+823,10823,Discharge summary,The patient was admitted with COPD. placed on ventilator. transferred to ICU.
+824,10824,Discharge summary,The patient was admitted with pneumonia. surgery performed. transferred to step-down unit.
+825,10825,Discharge summary,The patient was admitted with diabetes. administered IV fluids. discharged to rehab.
+826,10826,Discharge summary,The patient was admitted with pneumonia. blood transfusion given. transferred to step-down unit.
+827,10827,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged in stable condition.
+828,10828,Discharge summary,The patient was admitted with stroke. administered IV fluids. transferred to ICU.
+829,10829,Discharge summary,The patient was admitted with stroke. received dialysis. expired during hospital stay.
+830,10830,Discharge summary,The patient was admitted with stroke. underwent stent placement. requires long-term care.
+831,10831,Discharge summary,The patient was admitted with appendicitis. received dialysis. expired during hospital stay.
+832,10832,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. transferred to ICU.
+833,10833,Discharge summary,The patient was admitted with COPD. managed with insulin. expired during hospital stay.
+834,10834,Discharge summary,The patient was admitted with hypertension. surgery performed. transferred to ICU.
+835,10835,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. discharged in stable condition.
+836,10836,Discharge summary,The patient was admitted with COPD. started on beta-blockers. transferred to ICU.
+837,10837,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. requires long-term care.
+838,10838,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. transferred to step-down unit.
+839,10839,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. transferred to ICU.
+840,10840,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. requires long-term care.
+841,10841,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. transferred to step-down unit.
+842,10842,Discharge summary,The patient was admitted with heart failure. blood transfusion given. scheduled for follow-up.
+843,10843,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. scheduled for follow-up.
+844,10844,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. discharged to rehab.
+845,10845,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. requires long-term care.
+846,10846,Discharge summary,The patient was admitted with hypertension. underwent stent placement. expired during hospital stay.
+847,10847,Discharge summary,The patient was admitted with heart failure. underwent stent placement. transferred to ICU.
+848,10848,Discharge summary,The patient was admitted with diabetes. received dialysis. no complications.
+849,10849,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. requires long-term care.
+850,10850,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. no complications.
+851,10851,Discharge summary,The patient was admitted with diabetes. placed on ventilator. scheduled for follow-up.
+852,10852,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. transferred to ICU.
+853,10853,Discharge summary,The patient was admitted with stroke. underwent stent placement. discharged in stable condition.
+854,10854,Discharge summary,The patient was admitted with diabetes. started on beta-blockers. expired during hospital stay.
+855,10855,Discharge summary,The patient was admitted with hypertension. received dialysis. recovered fully.
+856,10856,Discharge summary,The patient was admitted with pneumonia. managed with insulin. recovered fully.
+857,10857,Discharge summary,The patient was admitted with kidney disease. received dialysis. recovered fully.
+858,10858,Discharge summary,The patient was admitted with pneumonia. managed with insulin. requires long-term care.
+859,10859,Discharge summary,The patient was admitted with hypertension. received dialysis. expired during hospital stay.
+860,10860,Discharge summary,The patient was admitted with pneumonia. placed on ventilator. scheduled for follow-up.
+861,10861,Discharge summary,The patient was admitted with diabetes. managed with insulin. transferred to step-down unit.
+862,10862,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. scheduled for follow-up.
+863,10863,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. transferred to step-down unit.
+864,10864,Discharge summary,The patient was admitted with COPD. blood transfusion given. transferred to ICU.
+865,10865,Discharge summary,The patient was admitted with stroke. received dialysis. discharged in stable condition.
+866,10866,Discharge summary,The patient was admitted with sepsis. managed with insulin. no complications.
+867,10867,Discharge summary,The patient was admitted with diabetes. placed on ventilator. recovered fully.
+868,10868,Discharge summary,The patient was admitted with heart failure. underwent stent placement. expired during hospital stay.
+869,10869,Discharge summary,The patient was admitted with diabetes. administered IV fluids. expired during hospital stay.
+870,10870,Discharge summary,The patient was admitted with stroke. placed on ventilator. recovered fully.
+871,10871,Discharge summary,The patient was admitted with COPD. started on beta-blockers. requires long-term care.
+872,10872,Discharge summary,The patient was admitted with kidney disease. placed on ventilator. requires long-term care.
+873,10873,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. recovered fully.
+874,10874,Discharge summary,The patient was admitted with pneumonia. surgery performed. recovered fully.
+875,10875,Discharge summary,The patient was admitted with diabetes. placed on ventilator. transferred to ICU.
+876,10876,Discharge summary,The patient was admitted with COPD. received dialysis. requires long-term care.
+877,10877,Discharge summary,The patient was admitted with appendicitis. placed on ventilator. discharged to rehab.
+878,10878,Discharge summary,The patient was admitted with sepsis. received dialysis. discharged to rehab.
+879,10879,Discharge summary,The patient was admitted with kidney disease. received dialysis. transferred to step-down unit.
+880,10880,Discharge summary,The patient was admitted with appendicitis. received dialysis. discharged to rehab.
+881,10881,Discharge summary,The patient was admitted with appendicitis. treated with antibiotics. expired during hospital stay.
+882,10882,Discharge summary,The patient was admitted with sepsis. chemotherapy started. expired during hospital stay.
+883,10883,Discharge summary,The patient was admitted with stroke. blood transfusion given. expired during hospital stay.
+884,10884,Discharge summary,The patient was admitted with hypertension. chemotherapy started. scheduled for follow-up.
+885,10885,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. transferred to ICU.
+886,10886,Discharge summary,The patient was admitted with appendicitis. administered IV fluids. transferred to step-down unit.
+887,10887,Discharge summary,The patient was admitted with heart failure. surgery performed. recovered fully.
+888,10888,Discharge summary,The patient was admitted with appendicitis. managed with insulin. transferred to ICU.
+889,10889,Discharge summary,The patient was admitted with stroke. received dialysis. no complications.
+890,10890,Discharge summary,The patient was admitted with sepsis. treated with antibiotics. expired during hospital stay.
+891,10891,Discharge summary,The patient was admitted with appendicitis. blood transfusion given. transferred to step-down unit.
+892,10892,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. recovered fully.
+893,10893,Discharge summary,The patient was admitted with kidney disease. managed with insulin. transferred to step-down unit.
+894,10894,Discharge summary,The patient was admitted with stroke. underwent stent placement. scheduled for follow-up.
+895,10895,Discharge summary,The patient was admitted with stroke. administered IV fluids. expired during hospital stay.
+896,10896,Discharge summary,The patient was admitted with heart failure. underwent stent placement. no complications.
+897,10897,Discharge summary,The patient was admitted with COPD. chemotherapy started. no complications.
+898,10898,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. recovered fully.
+899,10899,Discharge summary,The patient was admitted with heart failure. managed with insulin. requires long-term care.
+900,10900,Discharge summary,The patient was admitted with stroke. placed on ventilator. expired during hospital stay.
+901,10901,Discharge summary,The patient was admitted with kidney disease. treated with antibiotics. no complications.
+902,10902,Discharge summary,The patient was admitted with heart failure. administered IV fluids. transferred to ICU.
+903,10903,Discharge summary,The patient was admitted with appendicitis. surgery performed. recovered fully.
+904,10904,Discharge summary,The patient was admitted with hypertension. blood transfusion given. discharged to rehab.
+905,10905,Discharge summary,The patient was admitted with diabetes. placed on ventilator. transferred to ICU.
+906,10906,Discharge summary,The patient was admitted with COPD. surgery performed. requires long-term care.
+907,10907,Discharge summary,The patient was admitted with heart failure. received dialysis. discharged to rehab.
+908,10908,Discharge summary,The patient was admitted with myocardial infarction. chemotherapy started. recovered fully.
+909,10909,Discharge summary,The patient was admitted with COPD. chemotherapy started. discharged to rehab.
+910,10910,Discharge summary,The patient was admitted with myocardial infarction. underwent stent placement. discharged in stable condition.
+911,10911,Discharge summary,The patient was admitted with sepsis. received dialysis. expired during hospital stay.
+912,10912,Discharge summary,The patient was admitted with COPD. managed with insulin. transferred to ICU.
+913,10913,Discharge summary,The patient was admitted with myocardial infarction. received dialysis. expired during hospital stay.
+914,10914,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. discharged to rehab.
+915,10915,Discharge summary,The patient was admitted with kidney disease. received dialysis. transferred to step-down unit.
+916,10916,Discharge summary,The patient was admitted with myocardial infarction. managed with insulin. expired during hospital stay.
+917,10917,Discharge summary,The patient was admitted with myocardial infarction. treated with antibiotics. transferred to ICU.
+918,10918,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. requires long-term care.
+919,10919,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. no complications.
+920,10920,Discharge summary,The patient was admitted with kidney disease. blood transfusion given. recovered fully.
+921,10921,Discharge summary,The patient was admitted with kidney disease. managed with insulin. discharged to rehab.
+922,10922,Discharge summary,The patient was admitted with pneumonia. received dialysis. discharged to rehab.
+923,10923,Discharge summary,The patient was admitted with hypertension. started on beta-blockers. discharged to rehab.
+924,10924,Discharge summary,The patient was admitted with heart failure. blood transfusion given. expired during hospital stay.
+925,10925,Discharge summary,The patient was admitted with COPD. underwent stent placement. requires long-term care.
+926,10926,Discharge summary,The patient was admitted with COPD. underwent stent placement. recovered fully.
+927,10927,Discharge summary,The patient was admitted with hypertension. chemotherapy started. discharged to rehab.
+928,10928,Discharge summary,The patient was admitted with stroke. managed with insulin. requires long-term care.
+929,10929,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. no complications.
+930,10930,Discharge summary,The patient was admitted with stroke. managed with insulin. discharged to rehab.
+931,10931,Discharge summary,The patient was admitted with hypertension. blood transfusion given. discharged to rehab.
+932,10932,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. discharged in stable condition.
+933,10933,Discharge summary,The patient was admitted with diabetes. managed with insulin. expired during hospital stay.
+934,10934,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. discharged to rehab.
+935,10935,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. scheduled for follow-up.
+936,10936,Discharge summary,The patient was admitted with myocardial infarction. started on beta-blockers. discharged to rehab.
+937,10937,Discharge summary,The patient was admitted with heart failure. administered IV fluids. no complications.
+938,10938,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. discharged in stable condition.
+939,10939,Discharge summary,The patient was admitted with heart failure. blood transfusion given. transferred to step-down unit.
+940,10940,Discharge summary,The patient was admitted with stroke. managed with insulin. no complications.
+941,10941,Discharge summary,The patient was admitted with heart failure. blood transfusion given. discharged to rehab.
+942,10942,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. expired during hospital stay.
+943,10943,Discharge summary,The patient was admitted with pneumonia. managed with insulin. no complications.
+944,10944,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. transferred to ICU.
+945,10945,Discharge summary,The patient was admitted with sepsis. managed with insulin. expired during hospital stay.
+946,10946,Discharge summary,The patient was admitted with stroke. started on beta-blockers. discharged to rehab.
+947,10947,Discharge summary,The patient was admitted with hypertension. underwent stent placement. discharged in stable condition.
+948,10948,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. recovered fully.
+949,10949,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. discharged to rehab.
+950,10950,Discharge summary,The patient was admitted with heart failure. underwent stent placement. discharged in stable condition.
+951,10951,Discharge summary,The patient was admitted with pneumonia. started on beta-blockers. requires long-term care.
+952,10952,Discharge summary,The patient was admitted with stroke. underwent stent placement. requires long-term care.
+953,10953,Discharge summary,The patient was admitted with appendicitis. underwent stent placement. transferred to ICU.
+954,10954,Discharge summary,The patient was admitted with heart failure. placed on ventilator. no complications.
+955,10955,Discharge summary,The patient was admitted with sepsis. chemotherapy started. discharged in stable condition.
+956,10956,Discharge summary,The patient was admitted with pneumonia. surgery performed. scheduled for follow-up.
+957,10957,Discharge summary,The patient was admitted with COPD. surgery performed. scheduled for follow-up.
+958,10958,Discharge summary,The patient was admitted with pneumonia. underwent stent placement. discharged to rehab.
+959,10959,Discharge summary,The patient was admitted with hypertension. administered IV fluids. scheduled for follow-up.
+960,10960,Discharge summary,The patient was admitted with appendicitis. started on beta-blockers. no complications.
+961,10961,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. transferred to ICU.
+962,10962,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. recovered fully.
+963,10963,Discharge summary,The patient was admitted with kidney disease. received dialysis. no complications.
+964,10964,Discharge summary,The patient was admitted with kidney disease. started on beta-blockers. expired during hospital stay.
+965,10965,Discharge summary,The patient was admitted with heart failure. managed with insulin. transferred to ICU.
+966,10966,Discharge summary,The patient was admitted with heart failure. placed on ventilator. discharged in stable condition.
+967,10967,Discharge summary,The patient was admitted with myocardial infarction. administered IV fluids. no complications.
+968,10968,Discharge summary,The patient was admitted with hypertension. underwent stent placement. recovered fully.
+969,10969,Discharge summary,The patient was admitted with myocardial infarction. placed on ventilator. transferred to ICU.
+970,10970,Discharge summary,The patient was admitted with sepsis. managed with insulin. no complications.
+971,10971,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. scheduled for follow-up.
+972,10972,Discharge summary,The patient was admitted with stroke. blood transfusion given. transferred to ICU.
+973,10973,Discharge summary,The patient was admitted with diabetes. treated with antibiotics. requires long-term care.
+974,10974,Discharge summary,The patient was admitted with COPD. surgery performed. transferred to ICU.
+975,10975,Discharge summary,The patient was admitted with diabetes. placed on ventilator. expired during hospital stay.
+976,10976,Discharge summary,The patient was admitted with hypertension. surgery performed. transferred to step-down unit.
+977,10977,Discharge summary,The patient was admitted with heart failure. administered IV fluids. expired during hospital stay.
+978,10978,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. no complications.
+979,10979,Discharge summary,The patient was admitted with hypertension. chemotherapy started. discharged to rehab.
+980,10980,Discharge summary,The patient was admitted with stroke. treated with antibiotics. transferred to ICU.
+981,10981,Discharge summary,The patient was admitted with COPD. started on beta-blockers. transferred to ICU.
+982,10982,Discharge summary,The patient was admitted with kidney disease. underwent stent placement. requires long-term care.
+983,10983,Discharge summary,The patient was admitted with heart failure. blood transfusion given. discharged in stable condition.
+984,10984,Discharge summary,The patient was admitted with COPD. administered IV fluids. expired during hospital stay.
+985,10985,Discharge summary,The patient was admitted with heart failure. started on beta-blockers. transferred to step-down unit.
+986,10986,Discharge summary,The patient was admitted with stroke. placed on ventilator. recovered fully.
+987,10987,Discharge summary,The patient was admitted with hypertension. treated with antibiotics. discharged to rehab.
+988,10988,Discharge summary,The patient was admitted with stroke. underwent stent placement. requires long-term care.
+989,10989,Discharge summary,The patient was admitted with sepsis. started on beta-blockers. no complications.
+990,10990,Discharge summary,The patient was admitted with sepsis. surgery performed. discharged in stable condition.
+991,10991,Discharge summary,The patient was admitted with heart failure. chemotherapy started. discharged to rehab.
+992,10992,Discharge summary,The patient was admitted with pneumonia. administered IV fluids. transferred to step-down unit.
+993,10993,Discharge summary,The patient was admitted with pneumonia. received dialysis. discharged to rehab.
+994,10994,Discharge summary,The patient was admitted with hypertension. managed with insulin. discharged in stable condition.
+995,10995,Discharge summary,The patient was admitted with kidney disease. chemotherapy started. recovered fully.
+996,10996,Discharge summary,The patient was admitted with kidney disease. administered IV fluids. recovered fully.
+997,10997,Discharge summary,The patient was admitted with pneumonia. chemotherapy started. expired during hospital stay.
+998,10998,Discharge summary,The patient was admitted with sepsis. administered IV fluids. no complications.
+999,10999,Discharge summary,The patient was admitted with kidney disease. managed with insulin. transferred to ICU.
+1000,11000,Discharge summary,The patient was admitted with kidney disease. received dialysis. transferred to step-down unit.
+1001,200106,Discharge,Patient suffered a cardiac arrest in the ambulance. Resuscitation was attempted but unsuccessful.
+1002,200107,Nursing,Patient found unresponsive during night shift. Code Blue called. CPR initiated immediately.
+1003,200108,Physician,Transferred to ICU in critical condition. Required mechanical ventilation and vasopressors.
+1004,200109,Discharge,Patient experienced cardiac arrest. Intubation and ACLS protocol followed. Expired in ICU.
+1005,200110,Nursing,Flatline noted on monitor. No pulse. Emergency response team attempted CPR. Time of death: 01:20 AM.
+1006,200111,Progress Note,Patient's condition deteriorated despite treatment. Final rhythm was asystole. Declared deceased.
+1007,200112,Physician,Presented in cardiac shock. Resuscitation attempted but failed. Family notified of passing.
+1008,200113,Discharge,Multiple resuscitation attempts made after sudden collapse. Patient expired on Day 2.
+1009,200114,Nursing,Patient required continuous intubation and pressors. Became unresponsive during night. Code called.
+1010,200115,Physician,No return of spontaneous circulation after 25 minutes of CPR. Death confirmed by attending physician.
+1011,200116,Discharge,Developed sepsis leading to multi-organ failure. CPR unsuccessful. Time of death: 06:40 AM.
+1012,200117,Nursing,Unstable vitals throughout the shift. Found unresponsive and pulseless. Code Blue activated.
+1013,200118,Progress Note,Severe hypotension. Sudden cardiac arrest. Full code initiated. Pronounced dead.
+1014,200119,Physician,Advanced cancer patient. Arrested during the night. Family agreed to stop resuscitation.
+1015,200120,Nursing,Patient was found in respiratory distress. Became pulseless shortly after. Code Blue called.
+1016,200221,Discharge,Admitted post cardiac arrest. Continued deterioration. Resuscitation failed.
+1017,200222,Physician,"Sepsis, intubation, and vasopressors failed to stabilize patient. Expired within 48 hours."
+1018,200223,Nursing,Patient coded in early morning hours. CPR and defibrillation performed with no success.
+1019,200224,Progress Note,Code Blue initiated after bradycardia turned into cardiac arrest. No pulse regained.
+1020,200225,Discharge,"atient required intubation, vasopressors, and sedation. Ultimately expired from complications"
